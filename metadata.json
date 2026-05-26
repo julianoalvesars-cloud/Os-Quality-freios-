@@ -1,0 +1,6 @@
+{
+  "name": "Quality Freios",
+  "description": "Sistema de Ordem de Serviço Automotivo para preenchimento, compartilhamento via WhatsApp, geração de PDF e impressão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
